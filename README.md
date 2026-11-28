@@ -67,17 +67,17 @@
 
 <div align="center">
 
-> *"Know what you own, and know why you own it."*
-> — **Peter Lynch**
+> *"The stock market is filled with individuals who know the price of everything, but the value of nothing."*
+> — **Philip Fisher**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░` 90.6% of 2026 |
-| **Concept of the Day** | **Nelson-Siegel-Svensson** — a parametric yield-curve model with level, slope and two curvature factors. |
-| **Today's Tip** | If a strategy only works with one parameter set, it doesn't work. |
-| **Last Updated** | November 27, 2026 19:49 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░` 90.9% of 2026 |
+| **Concept of the Day** | **Implied Volatility** — the volatility that makes an option-pricing model match the market price. |
+| **Today's Tip** | Version your data, not just your code. |
+| **Last Updated** | November 28, 2026 18:41 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
