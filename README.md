@@ -67,17 +67,17 @@
 
 <div align="center">
 
-> *"It's not whether you're right or wrong, but how much money you make when you're right and how much you lose when you're wrong."*
-> — **George Soros**
+> *"The individual investor should act consistently as an investor and not as a speculator."*
+> — **Benjamin Graham**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░` 91.2% of 2026 |
-| **Concept of the Day** | **Volatility Risk Premium** — implied volatility tends to exceed realized volatility; option sellers are paid for bearing it. |
-| **Today's Tip** | Plot the equity curve. Summary stats hide regime changes. |
-| **Last Updated** | November 29, 2026 19:00 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░` 91.5% of 2026 |
+| **Concept of the Day** | **Cointegration** — a stationary linear combination of non-stationary series; the basis of pairs trading. |
+| **Today's Tip** | Set a random seed so your simulations are reproducible. |
+| **Last Updated** | November 30, 2026 23:55 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
