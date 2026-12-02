@@ -67,17 +67,17 @@
 
 <div align="center">
 
-> *"The individual investor should act consistently as an investor and not as a speculator."*
-> — **Benjamin Graham**
+> *"Risk comes from not knowing what you're doing."*
+> — **Warren Buffett**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░` 91.5% of 2026 |
-| **Concept of the Day** | **Cointegration** — a stationary linear combination of non-stationary series; the basis of pairs trading. |
-| **Today's Tip** | Set a random seed so your simulations are reproducible. |
-| **Last Updated** | November 30, 2026 23:55 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░` 91.9% of 2026 |
+| **Concept of the Day** | **Risk Parity** — weights assets so each contributes equally to total portfolio risk. |
+| **Today's Tip** | Always backtest out-of-sample. In-sample Sharpe ratios lie. |
+| **Last Updated** | December 02, 2026 08:30 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
