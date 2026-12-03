@@ -67,17 +67,17 @@
 
 <div align="center">
 
-> *"Risk comes from not knowing what you're doing."*
-> — **Warren Buffett**
+> *"In the short run, the market is a voting machine but in the long run, it is a weighing machine."*
+> — **Benjamin Graham**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░` 91.9% of 2026 |
-| **Concept of the Day** | **Risk Parity** — weights assets so each contributes equally to total portfolio risk. |
-| **Today's Tip** | Always backtest out-of-sample. In-sample Sharpe ratios lie. |
-| **Last Updated** | December 02, 2026 08:30 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░` 92.2% of 2026 |
+| **Concept of the Day** | **Information Ratio** — active return over tracking error; Sharpe for benchmark-relative managers. |
+| **Today's Tip** | Include transaction costs and slippage before you trust any backtest. |
+| **Last Updated** | December 03, 2026 13:07 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
