@@ -67,17 +67,17 @@
 
 <div align="center">
 
-> *"In the short run, the market is a voting machine but in the long run, it is a weighing machine."*
-> — **Benjamin Graham**
+> *"The four most dangerous words in investing are: 'this time it's different.'"*
+> — **Sir John Templeton**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░` 92.2% of 2026 |
-| **Concept of the Day** | **Information Ratio** — active return over tracking error; Sharpe for benchmark-relative managers. |
-| **Today's Tip** | Include transaction costs and slippage before you trust any backtest. |
-| **Last Updated** | December 03, 2026 13:07 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 92.6% of 2026 |
+| **Concept of the Day** | **Ledoit-Wolf Shrinkage** — pulls the sample covariance matrix toward a structured target to cut estimation error. |
+| **Today's Tip** | Beware look-ahead bias: only use data that was available at decision time. |
+| **Last Updated** | December 04, 2026 19:37 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
