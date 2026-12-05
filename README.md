@@ -67,17 +67,17 @@
 
 <div align="center">
 
-> *"The four most dangerous words in investing are: 'this time it's different.'"*
-> — **Sir John Templeton**
+> *"All models are wrong, but some are useful."*
+> — **George E. P. Box**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 92.6% of 2026 |
-| **Concept of the Day** | **Ledoit-Wolf Shrinkage** — pulls the sample covariance matrix toward a structured target to cut estimation error. |
-| **Today's Tip** | Beware look-ahead bias: only use data that was available at decision time. |
-| **Last Updated** | December 04, 2026 19:37 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 92.8% of 2026 |
+| **Concept of the Day** | **Walk-Forward Analysis** — re-fit on a rolling window, test on the next unseen slice; repeat. |
+| **Today's Tip** | Survivorship bias inflates returns. Include delisted assets. |
+| **Last Updated** | December 05, 2026 19:06 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
