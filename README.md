@@ -67,17 +67,17 @@
 
 <div align="center">
 
-> *"All models are wrong, but some are useful."*
-> — **George E. P. Box**
+> *"Diversification is the only free lunch in finance."*
+> — **Harry Markowitz (attributed)**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 92.8% of 2026 |
-| **Concept of the Day** | **Walk-Forward Analysis** — re-fit on a rolling window, test on the next unseen slice; repeat. |
-| **Today's Tip** | Survivorship bias inflates returns. Include delisted assets. |
-| **Last Updated** | December 05, 2026 19:06 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 93.1% of 2026 |
+| **Concept of the Day** | **Sharpe Ratio** — excess return per unit of total volatility; the default yardstick for risk-adjusted performance. |
+| **Today's Tip** | Log returns add over time; simple returns add across assets. |
+| **Last Updated** | December 06, 2026 19:03 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
