@@ -67,17 +67,17 @@
 
 <div align="center">
 
-> *"Diversification is the only free lunch in finance."*
-> — **Harry Markowitz (attributed)**
+> *"In God we trust. All others must bring data."*
+> — **W. Edwards Deming (attributed)**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 93.1% of 2026 |
-| **Concept of the Day** | **Sharpe Ratio** — excess return per unit of total volatility; the default yardstick for risk-adjusted performance. |
-| **Today's Tip** | Log returns add over time; simple returns add across assets. |
-| **Last Updated** | December 06, 2026 19:03 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 93.4% of 2026 |
+| **Concept of the Day** | **Value at Risk (VaR)** — the loss threshold not exceeded with a given confidence over a given horizon. |
+| **Today's Tip** | Shrink your covariance matrix before optimizing. |
+| **Last Updated** | December 08, 2026 00:20 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
