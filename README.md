@@ -74,10 +74,10 @@
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 93.4% of 2026 |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 93.7% of 2026 |
 | **Concept of the Day** | **Value at Risk (VaR)** — the loss threshold not exceeded with a given confidence over a given horizon. |
 | **Today's Tip** | Shrink your covariance matrix before optimizing. |
-| **Last Updated** | December 08, 2026 00:20 UTC |
+| **Last Updated** | December 08, 2026 22:13 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
