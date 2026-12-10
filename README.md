@@ -67,17 +67,17 @@
 
 <div align="center">
 
-> *"In God we trust. All others must bring data."*
-> — **W. Edwards Deming (attributed)**
+> *"The stock market is filled with individuals who know the price of everything, but the value of nothing."*
+> — **Philip Fisher**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 93.7% of 2026 |
-| **Concept of the Day** | **Value at Risk (VaR)** — the loss threshold not exceeded with a given confidence over a given horizon. |
-| **Today's Tip** | Shrink your covariance matrix before optimizing. |
-| **Last Updated** | December 08, 2026 22:13 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 94.0% of 2026 |
+| **Concept of the Day** | **GARCH(1,1)** — models volatility clustering: today's variance depends on yesterday's shock and yesterday's variance. |
+| **Today's Tip** | Version your data, not just your code. |
+| **Last Updated** | December 10, 2026 01:18 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
