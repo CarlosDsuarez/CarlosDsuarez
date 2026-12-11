@@ -67,17 +67,17 @@
 
 <div align="center">
 
-> *"The stock market is filled with individuals who know the price of everything, but the value of nothing."*
-> — **Philip Fisher**
+> *"It's not whether you're right or wrong, but how much money you make when you're right and how much you lose when you're wrong."*
+> — **George Soros**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 94.0% of 2026 |
-| **Concept of the Day** | **GARCH(1,1)** — models volatility clustering: today's variance depends on yesterday's shock and yesterday's variance. |
-| **Today's Tip** | Version your data, not just your code. |
-| **Last Updated** | December 10, 2026 01:18 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 94.3% of 2026 |
+| **Concept of the Day** | **Hierarchical Risk Parity** — clusters assets by correlation and allocates risk top-down, avoiding the covariance inversion that makes Markowitz unstable. |
+| **Today's Tip** | Plot the equity curve. Summary stats hide regime changes. |
+| **Last Updated** | December 11, 2026 04:10 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
