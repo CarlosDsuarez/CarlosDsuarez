@@ -67,17 +67,17 @@
 
 <div align="center">
 
-> *"It's not whether you're right or wrong, but how much money you make when you're right and how much you lose when you're wrong."*
-> — **George Soros**
+> *"The individual investor should act consistently as an investor and not as a speculator."*
+> — **Benjamin Graham**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 94.3% of 2026 |
-| **Concept of the Day** | **Hierarchical Risk Parity** — clusters assets by correlation and allocates risk top-down, avoiding the covariance inversion that makes Markowitz unstable. |
-| **Today's Tip** | Plot the equity curve. Summary stats hide regime changes. |
-| **Last Updated** | December 11, 2026 04:10 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 94.6% of 2026 |
+| **Concept of the Day** | **Kelly Criterion** — the bet size that maximizes long-run log wealth; most practitioners use a fraction of it. |
+| **Today's Tip** | Set a random seed so your simulations are reproducible. |
+| **Last Updated** | December 12, 2026 03:57 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
