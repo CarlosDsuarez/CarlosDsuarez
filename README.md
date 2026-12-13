@@ -67,17 +67,17 @@
 
 <div align="center">
 
-> *"The individual investor should act consistently as an investor and not as a speculator."*
-> — **Benjamin Graham**
+> *"Price is what you pay. Value is what you get."*
+> — **Warren Buffett**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 94.6% of 2026 |
-| **Concept of the Day** | **Kelly Criterion** — the bet size that maximizes long-run log wealth; most practitioners use a fraction of it. |
-| **Today's Tip** | Set a random seed so your simulations are reproducible. |
-| **Last Updated** | December 12, 2026 03:57 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 94.8% of 2026 |
+| **Concept of the Day** | **Maximum Drawdown** — the largest peak-to-trough loss; the number investors actually feel. |
+| **Today's Tip** | Correlations go to one in a crisis. Stress-test for it. |
+| **Last Updated** | December 13, 2026 02:34 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
