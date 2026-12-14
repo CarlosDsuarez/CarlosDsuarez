@@ -67,17 +67,17 @@
 
 <div align="center">
 
-> *"Price is what you pay. Value is what you get."*
+> *"Risk comes from not knowing what you're doing."*
 > — **Warren Buffett**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 94.8% of 2026 |
-| **Concept of the Day** | **Maximum Drawdown** — the largest peak-to-trough loss; the number investors actually feel. |
-| **Today's Tip** | Correlations go to one in a crisis. Stress-test for it. |
-| **Last Updated** | December 13, 2026 02:34 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 95.1% of 2026 |
+| **Concept of the Day** | **Beta** — sensitivity of an asset's returns to the market's returns. |
+| **Today's Tip** | Always backtest out-of-sample. In-sample Sharpe ratios lie. |
+| **Last Updated** | December 14, 2026 02:21 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
