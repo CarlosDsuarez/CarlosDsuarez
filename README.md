@@ -67,17 +67,17 @@
 
 <div align="center">
 
-> *"Risk comes from not knowing what you're doing."*
-> — **Warren Buffett**
+> *"In the short run, the market is a voting machine but in the long run, it is a weighing machine."*
+> — **Benjamin Graham**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 95.1% of 2026 |
-| **Concept of the Day** | **Beta** — sensitivity of an asset's returns to the market's returns. |
-| **Today's Tip** | Always backtest out-of-sample. In-sample Sharpe ratios lie. |
-| **Last Updated** | December 14, 2026 02:21 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 95.4% of 2026 |
+| **Concept of the Day** | **Modified Duration** — approximate % price change of a bond for a 1% change in yield. |
+| **Today's Tip** | Include transaction costs and slippage before you trust any backtest. |
+| **Last Updated** | December 15, 2026 08:19 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
