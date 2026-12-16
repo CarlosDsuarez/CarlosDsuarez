@@ -67,17 +67,17 @@
 
 <div align="center">
 
-> *"In the short run, the market is a voting machine but in the long run, it is a weighing machine."*
-> — **Benjamin Graham**
+> *"The four most dangerous words in investing are: 'this time it's different.'"*
+> — **Sir John Templeton**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 95.4% of 2026 |
-| **Concept of the Day** | **Modified Duration** — approximate % price change of a bond for a 1% change in yield. |
-| **Today's Tip** | Include transaction costs and slippage before you trust any backtest. |
-| **Last Updated** | December 15, 2026 08:19 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 95.7% of 2026 |
+| **Concept of the Day** | **Convexity** — the curvature of the price-yield relationship; second-order correction to duration. |
+| **Today's Tip** | Beware look-ahead bias: only use data that was available at decision time. |
+| **Last Updated** | December 16, 2026 04:56 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
