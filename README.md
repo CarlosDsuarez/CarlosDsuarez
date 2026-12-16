@@ -74,10 +74,10 @@
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 95.7% of 2026 |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 95.8% of 2026 |
 | **Concept of the Day** | **Convexity** — the curvature of the price-yield relationship; second-order correction to duration. |
 | **Today's Tip** | Beware look-ahead bias: only use data that was available at decision time. |
-| **Last Updated** | December 16, 2026 04:56 UTC |
+| **Last Updated** | December 16, 2026 20:10 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
