@@ -67,17 +67,17 @@
 
 <div align="center">
 
-> *"The four most dangerous words in investing are: 'this time it's different.'"*
-> — **Sir John Templeton**
+> *"All models are wrong, but some are useful."*
+> — **George E. P. Box**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 95.8% of 2026 |
-| **Concept of the Day** | **Convexity** — the curvature of the price-yield relationship; second-order correction to duration. |
-| **Today's Tip** | Beware look-ahead bias: only use data that was available at decision time. |
-| **Last Updated** | December 16, 2026 20:10 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 96.1% of 2026 |
+| **Concept of the Day** | **Nelson-Siegel-Svensson** — a parametric yield-curve model with level, slope and two curvature factors. |
+| **Today's Tip** | Survivorship bias inflates returns. Include delisted assets. |
+| **Last Updated** | December 17, 2026 17:05 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
