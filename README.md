@@ -67,17 +67,17 @@
 
 <div align="center">
 
-> *"All models are wrong, but some are useful."*
-> — **George E. P. Box**
+> *"Diversification is the only free lunch in finance."*
+> — **Harry Markowitz (attributed)**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 96.1% of 2026 |
-| **Concept of the Day** | **Nelson-Siegel-Svensson** — a parametric yield-curve model with level, slope and two curvature factors. |
-| **Today's Tip** | Survivorship bias inflates returns. Include delisted assets. |
-| **Last Updated** | December 17, 2026 17:05 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 96.4% of 2026 |
+| **Concept of the Day** | **Implied Volatility** — the volatility that makes an option-pricing model match the market price. |
+| **Today's Tip** | Log returns add over time; simple returns add across assets. |
+| **Last Updated** | December 18, 2026 16:38 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
