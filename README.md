@@ -67,17 +67,17 @@
 
 <div align="center">
 
-> *"Diversification is the only free lunch in finance."*
-> — **Harry Markowitz (attributed)**
+> *"The market can remain irrational longer than you can remain solvent."*
+> — **John Maynard Keynes (attributed)**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 96.4% of 2026 |
-| **Concept of the Day** | **Implied Volatility** — the volatility that makes an option-pricing model match the market price. |
-| **Today's Tip** | Log returns add over time; simple returns add across assets. |
-| **Last Updated** | December 18, 2026 16:38 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 96.6% of 2026 |
+| **Concept of the Day** | **Volatility Risk Premium** — implied volatility tends to exceed realized volatility; option sellers are paid for bearing it. |
+| **Today's Tip** | Annualize volatility with sqrt(252) for daily data, not 252. |
+| **Last Updated** | December 19, 2026 15:41 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
