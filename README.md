@@ -67,17 +67,17 @@
 
 <div align="center">
 
-> *"The market can remain irrational longer than you can remain solvent."*
-> — **John Maynard Keynes (attributed)**
+> *"In God we trust. All others must bring data."*
+> — **W. Edwards Deming (attributed)**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 96.6% of 2026 |
-| **Concept of the Day** | **Volatility Risk Premium** — implied volatility tends to exceed realized volatility; option sellers are paid for bearing it. |
-| **Today's Tip** | Annualize volatility with sqrt(252) for daily data, not 252. |
-| **Last Updated** | December 19, 2026 15:41 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 96.9% of 2026 |
+| **Concept of the Day** | **Cointegration** — a stationary linear combination of non-stationary series; the basis of pairs trading. |
+| **Today's Tip** | Shrink your covariance matrix before optimizing. |
+| **Last Updated** | December 20, 2026 15:57 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
