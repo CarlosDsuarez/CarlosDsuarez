@@ -67,17 +67,17 @@
 
 <div align="center">
 
-> *"In God we trust. All others must bring data."*
-> — **W. Edwards Deming (attributed)**
+> *"Know what you own, and know why you own it."*
+> — **Peter Lynch**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 96.9% of 2026 |
-| **Concept of the Day** | **Cointegration** — a stationary linear combination of non-stationary series; the basis of pairs trading. |
-| **Today's Tip** | Shrink your covariance matrix before optimizing. |
-| **Last Updated** | December 20, 2026 15:57 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 97.2% of 2026 |
+| **Concept of the Day** | **Mean Reversion** — the tendency of a series to drift back toward a long-run average. |
+| **Today's Tip** | If a strategy only works with one parameter set, it doesn't work. |
+| **Last Updated** | December 21, 2026 20:04 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
