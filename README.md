@@ -67,17 +67,17 @@
 
 <div align="center">
 
-> *"Know what you own, and know why you own it."*
-> — **Peter Lynch**
+> *"The stock market is filled with individuals who know the price of everything, but the value of nothing."*
+> — **Philip Fisher**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 97.2% of 2026 |
-| **Concept of the Day** | **Mean Reversion** — the tendency of a series to drift back toward a long-run average. |
-| **Today's Tip** | If a strategy only works with one parameter set, it doesn't work. |
-| **Last Updated** | December 21, 2026 20:04 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 97.5% of 2026 |
+| **Concept of the Day** | **Risk Parity** — weights assets so each contributes equally to total portfolio risk. |
+| **Today's Tip** | Version your data, not just your code. |
+| **Last Updated** | December 22, 2026 17:51 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
