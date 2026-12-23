@@ -67,17 +67,17 @@
 
 <div align="center">
 
-> *"The stock market is filled with individuals who know the price of everything, but the value of nothing."*
-> — **Philip Fisher**
+> *"It's not whether you're right or wrong, but how much money you make when you're right and how much you lose when you're wrong."*
+> — **George Soros**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░` 97.5% of 2026 |
-| **Concept of the Day** | **Risk Parity** — weights assets so each contributes equally to total portfolio risk. |
-| **Today's Tip** | Version your data, not just your code. |
-| **Last Updated** | December 22, 2026 17:51 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓` 97.7% of 2026 |
+| **Concept of the Day** | **Information Ratio** — active return over tracking error; Sharpe for benchmark-relative managers. |
+| **Today's Tip** | Plot the equity curve. Summary stats hide regime changes. |
+| **Last Updated** | December 23, 2026 17:44 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
