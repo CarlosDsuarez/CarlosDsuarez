@@ -67,17 +67,17 @@
 
 <div align="center">
 
-> *"It's not whether you're right or wrong, but how much money you make when you're right and how much you lose when you're wrong."*
-> — **George Soros**
+> *"The individual investor should act consistently as an investor and not as a speculator."*
+> — **Benjamin Graham**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓` 97.7% of 2026 |
-| **Concept of the Day** | **Information Ratio** — active return over tracking error; Sharpe for benchmark-relative managers. |
-| **Today's Tip** | Plot the equity curve. Summary stats hide regime changes. |
-| **Last Updated** | December 23, 2026 17:44 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓` 98.0% of 2026 |
+| **Concept of the Day** | **Ledoit-Wolf Shrinkage** — pulls the sample covariance matrix toward a structured target to cut estimation error. |
+| **Today's Tip** | Set a random seed so your simulations are reproducible. |
+| **Last Updated** | December 24, 2026 17:33 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
