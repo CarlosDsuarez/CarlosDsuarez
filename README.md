@@ -67,17 +67,17 @@
 
 <div align="center">
 
-> *"The individual investor should act consistently as an investor and not as a speculator."*
-> — **Benjamin Graham**
+> *"Price is what you pay. Value is what you get."*
+> — **Warren Buffett**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓` 98.0% of 2026 |
-| **Concept of the Day** | **Ledoit-Wolf Shrinkage** — pulls the sample covariance matrix toward a structured target to cut estimation error. |
-| **Today's Tip** | Set a random seed so your simulations are reproducible. |
-| **Last Updated** | December 24, 2026 17:33 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓` 98.3% of 2026 |
+| **Concept of the Day** | **Walk-Forward Analysis** — re-fit on a rolling window, test on the next unseen slice; repeat. |
+| **Today's Tip** | Correlations go to one in a crisis. Stress-test for it. |
+| **Last Updated** | December 25, 2026 17:29 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
