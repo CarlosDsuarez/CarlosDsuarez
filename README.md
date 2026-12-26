@@ -67,17 +67,17 @@
 
 <div align="center">
 
-> *"Price is what you pay. Value is what you get."*
+> *"Risk comes from not knowing what you're doing."*
 > — **Warren Buffett**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓` 98.3% of 2026 |
-| **Concept of the Day** | **Walk-Forward Analysis** — re-fit on a rolling window, test on the next unseen slice; repeat. |
-| **Today's Tip** | Correlations go to one in a crisis. Stress-test for it. |
-| **Last Updated** | December 25, 2026 17:29 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓` 98.5% of 2026 |
+| **Concept of the Day** | **Sharpe Ratio** — excess return per unit of total volatility; the default yardstick for risk-adjusted performance. |
+| **Today's Tip** | Always backtest out-of-sample. In-sample Sharpe ratios lie. |
+| **Last Updated** | December 26, 2026 16:46 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
