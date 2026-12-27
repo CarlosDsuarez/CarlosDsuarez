@@ -67,17 +67,17 @@
 
 <div align="center">
 
-> *"Risk comes from not knowing what you're doing."*
-> — **Warren Buffett**
+> *"In the short run, the market is a voting machine but in the long run, it is a weighing machine."*
+> — **Benjamin Graham**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓` 98.5% of 2026 |
-| **Concept of the Day** | **Sharpe Ratio** — excess return per unit of total volatility; the default yardstick for risk-adjusted performance. |
-| **Today's Tip** | Always backtest out-of-sample. In-sample Sharpe ratios lie. |
-| **Last Updated** | December 26, 2026 16:46 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓` 98.8% of 2026 |
+| **Concept of the Day** | **Sortino Ratio** — like Sharpe, but penalizes only downside volatility. |
+| **Today's Tip** | Include transaction costs and slippage before you trust any backtest. |
+| **Last Updated** | December 27, 2026 17:16 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
