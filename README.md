@@ -67,17 +67,17 @@
 
 <div align="center">
 
-> *"In the short run, the market is a voting machine but in the long run, it is a weighing machine."*
-> — **Benjamin Graham**
+> *"The four most dangerous words in investing are: 'this time it's different.'"*
+> — **Sir John Templeton**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓` 98.8% of 2026 |
-| **Concept of the Day** | **Sortino Ratio** — like Sharpe, but penalizes only downside volatility. |
-| **Today's Tip** | Include transaction costs and slippage before you trust any backtest. |
-| **Last Updated** | December 27, 2026 17:16 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓` 99.1% of 2026 |
+| **Concept of the Day** | **Value at Risk (VaR)** — the loss threshold not exceeded with a given confidence over a given horizon. |
+| **Today's Tip** | Beware look-ahead bias: only use data that was available at decision time. |
+| **Last Updated** | December 28, 2026 21:22 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
