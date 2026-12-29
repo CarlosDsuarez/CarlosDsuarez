@@ -67,17 +67,17 @@
 
 <div align="center">
 
-> *"The four most dangerous words in investing are: 'this time it's different.'"*
-> — **Sir John Templeton**
+> *"All models are wrong, but some are useful."*
+> — **George E. P. Box**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓` 99.1% of 2026 |
-| **Concept of the Day** | **Value at Risk (VaR)** — the loss threshold not exceeded with a given confidence over a given horizon. |
-| **Today's Tip** | Beware look-ahead bias: only use data that was available at decision time. |
-| **Last Updated** | December 28, 2026 21:22 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓` 99.4% of 2026 |
+| **Concept of the Day** | **Expected Shortfall (CVaR)** — the average loss in the tail beyond VaR; coherent, unlike VaR. |
+| **Today's Tip** | Survivorship bias inflates returns. Include delisted assets. |
+| **Last Updated** | December 29, 2026 18:31 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
