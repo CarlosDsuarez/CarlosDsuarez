@@ -67,17 +67,17 @@
 
 <div align="center">
 
-> *"All models are wrong, but some are useful."*
-> — **George E. P. Box**
+> *"Diversification is the only free lunch in finance."*
+> — **Harry Markowitz (attributed)**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓` 99.4% of 2026 |
-| **Concept of the Day** | **Expected Shortfall (CVaR)** — the average loss in the tail beyond VaR; coherent, unlike VaR. |
-| **Today's Tip** | Survivorship bias inflates returns. Include delisted assets. |
-| **Last Updated** | December 29, 2026 18:31 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓` 99.7% of 2026 |
+| **Concept of the Day** | **GARCH(1,1)** — models volatility clustering: today's variance depends on yesterday's shock and yesterday's variance. |
+| **Today's Tip** | Log returns add over time; simple returns add across assets. |
+| **Last Updated** | December 30, 2026 18:17 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
