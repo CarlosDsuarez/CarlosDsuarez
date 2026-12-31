@@ -67,17 +67,17 @@
 
 <div align="center">
 
-> *"Diversification is the only free lunch in finance."*
-> — **Harry Markowitz (attributed)**
+> *"The market can remain irrational longer than you can remain solvent."*
+> — **John Maynard Keynes (attributed)**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓` 99.7% of 2026 |
-| **Concept of the Day** | **GARCH(1,1)** — models volatility clustering: today's variance depends on yesterday's shock and yesterday's variance. |
-| **Today's Tip** | Log returns add over time; simple returns add across assets. |
-| **Last Updated** | December 30, 2026 18:17 UTC |
+| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓` 99.9% of 2026 |
+| **Concept of the Day** | **Hierarchical Risk Parity** — clusters assets by correlation and allocates risk top-down, avoiding the covariance inversion that makes Markowitz unstable. |
+| **Today's Tip** | Annualize volatility with sqrt(252) for daily data, not 252. |
+| **Last Updated** | December 31, 2026 18:25 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
