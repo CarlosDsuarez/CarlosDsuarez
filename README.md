@@ -67,17 +67,17 @@
 
 <div align="center">
 
-> *"The market can remain irrational longer than you can remain solvent."*
-> — **John Maynard Keynes (attributed)**
+> *"In the short run, the market is a voting machine but in the long run, it is a weighing machine."*
+> — **Benjamin Graham**
 
 </div>
 
 | | |
 |---|---|
-| **Year Progress** | `▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓` 99.9% of 2026 |
-| **Concept of the Day** | **Hierarchical Risk Parity** — clusters assets by correlation and allocates risk top-down, avoiding the covariance inversion that makes Markowitz unstable. |
-| **Today's Tip** | Annualize volatility with sqrt(252) for daily data, not 252. |
-| **Last Updated** | December 31, 2026 18:25 UTC |
+| **Year Progress** | `░░░░░░░░░░░░░░░░░░░░` 0.2% of 2027 |
+| **Concept of the Day** | **Sortino Ratio** — like Sharpe, but penalizes only downside volatility. |
+| **Today's Tip** | Include transaction costs and slippage before you trust any backtest. |
+| **Last Updated** | January 01, 2027 18:44 UTC |
 <!-- DAILY-UPDATE:END -->
 
 ---
